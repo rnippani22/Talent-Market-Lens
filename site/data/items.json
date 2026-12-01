@@ -1,6 +1,54 @@
 {
- "updated": "2026-11-30T08:29:19+00:00",
+ "updated": "2026-12-01T02:13:13+00:00",
  "items": [
+  {
+   "id": "c8601abd0d4881d0",
+   "date": "2026-11-30",
+   "title": "Colorado’s AI Hiring Law Creates New Industry Compliance Risks",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaEkyLTBIbEtlQWdLNlpMQy1ySy1PMG9Sbk9lMmZ5SDcybTVWT2gzUW45MnFwb00wNDVNbTd2R0h3NmNyQVRMdXV6RlBrMlk3WDZSWURZVG8wRXk4S1FBRHQydm05UEZrTUhMVURwSGhGXzVKVHFFQzZ4UGpfTXRySUNpSVRoVUlYNmpQVGx0VEkzZ0dZTHhpYTBIYjBScXNhMk1HSTNCYW5QaGdlWEdBMVpKaFBsZw?oc=5",
+   "source": "Bloomberg Law News",
+   "category": "AI: Regulation",
+   "vendors": [],
+   "summary": "Reported by Bloomberg Law News.",
+   "via": "rules"
+  },
+  {
+   "id": "b957577d241251da",
+   "date": "2026-11-30",
+   "title": "OpenAI expands legal AI hiring as it targets law firms and in-house teams",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZXljbzZZUVh5bEtrUTVzTGdOTXY2eUZxRDNKd0dOZTBvUjQ5QVg1VG93czhISVpxWUxaRk9lc20xSHVhaEpIY3hlbThURk81V1pvMTNCSXFFM1pGTTlNSDlPa19vT05YU1J0eThCZl9yNDZWM0JMU1VUYVVRNVkwTWgyeDNDNmFBMVY4QlE0WQ?oc=5",
+   "source": "Traders Union",
+   "category": "Other",
+   "vendors": [
+    "OpenAI"
+   ],
+   "summary": "Other: OpenAI. Reported by Traders Union.",
+   "via": "rules"
+  },
+  {
+   "id": "e493be682906ce7a",
+   "date": "2026-11-30",
+   "title": "Compliance Sets the Floor for Mexico's 2027 HR Tech Budgets",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjNFZUJvVGVKVHN5ajRIVDVBWVYzdGZ1V2dvWE5SaUU0VThscWFiRG9SVUZ0ckNTYVVURFVhUzFsdXhDSmtaczd3MzJqRXluYWdGNXRKVEM5VEFJMC1LSmFCc2xrZDZUaGVtMjVnZFRtTm8zSmJtS2M1WWk5RGk5a0wyS2pMSVd3V2tuMUhsM2hUcWhO?oc=5",
+   "source": "Mexico Business News",
+   "category": "AI: Regulation",
+   "vendors": [],
+   "summary": "Reported by Mexico Business News.",
+   "via": "rules"
+  },
+  {
+   "id": "b0bece535114a035",
+   "date": "2026-11-30",
+   "title": "More employers say AI is driving, not reducing, job growth",
+   "url": "https://www.hrdive.com/news/more-employers-say-ai-is-driving-not-reducing-job-growth/875893/",
+   "source": "HR Dive",
+   "category": "AI: Recruiter experience",
+   "vendors": [
+    "ZipRecruiter"
+   ],
+   "summary": "Entry-level workers are expected to make up a larger percentage of new hires in 2027 than they did in 2025, according to a study from ZipRecruiter.",
+   "via": "rules"
+  },
   {
    "id": "d1779a3b4bdeb122",
    "date": "2026-11-28",
@@ -58,6 +106,28 @@
     "Archer"
    ],
    "summary": "Funding: Archer; $10 Million. Reported by Pulse 2.0.",
+   "via": "rules"
+  },
+  {
+   "id": "6df4e7484ac23177",
+   "date": "2026-11-26",
+   "title": "8 Best Applicant Tracking Systems in 2026",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wVC1jZ3NKN1pTR2pqc0VEbjlPWEpMLTg0ZnNrWFJPd2NsQWpTbVZ2Ml8xTVpBQTRHUG5NVWdwY2d0MTNJV3RnbldwR01KTU00MHp1a2RzM1lsT010M0MzYW53S1laekp0OHZTMXZpVXY3ZlVZTE1vdw?oc=5",
+   "source": "TechRepublic",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by TechRepublic.",
+   "via": "rules"
+  },
+  {
+   "id": "ca369f5fb0bfdb74",
+   "date": "2026-11-26",
+   "title": "AI Hiring Tools As Lie Detectors: What A Newly Filed Class Action Means For Employers Using Interview Proctoring Software In Massachusetts",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQREpZYmVEQV9pWHdZZlRFcVcxYXRKZzBkalpPMzk3bVhMM2xIZmhWNHlvNGEwM25JaldKazV1ajFvTDdtMzhvQ29fLWdKRUxYbzdpTF9qbGYtV0FsSXZ4ZW9YRUUxb0tMclByeXRRRWZxZnJtN3dDRDVpeWk3V3lNNkFOU0wyczEyUXNmV3hDQ21RUlRtT0UyOGNNTmlxOHJxaDNZNTROZThzczVheUZTX0FZd0pfX0tDWTN2dzdxa3ZoeGZlRmtPVEZGWlNJNWRaN2NzamNtU0RoN3E0SnlPUW5SUS1Hd1NUZ0dIMTVUcGFScms1TDZELXBBU2hNWmlfVTdqdzhnaS1IMUt0S3B5MTdzNWQxSjVRZjYyX1AyS2pCZTJTNURfQ01qeGlka0FY?oc=5",
+   "source": "Legal 500",
+   "category": "Legal",
+   "vendors": [],
+   "summary": "Reported by Legal 500.",
    "via": "rules"
   },
   {
