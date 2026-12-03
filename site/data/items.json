@@ -1,6 +1,122 @@
 {
- "updated": "2026-12-02T02:40:29+00:00",
+ "updated": "2026-12-03T07:29:44+00:00",
  "items": [
+  {
+   "id": "ac9bd878c4f1f8e6",
+   "date": "2026-12-03",
+   "title": "Evan White PR Launches 2027 HR Tech PR and Visibility Survey",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZTJPZURIVF9RTWlUam03N1BxN0dyTVpGdkJMQkpnZFFSc0JBMjdNai01SG40MEZsS1hrbm9CeGQxaWZRbnFWRVp4dnUxTHNHLUNvUlBJWmx4amthQXBibmpDOFJnYWpIRmpZS1loUldIalhiMEl6YkUzNTVHSWJxQi1tN21ueE5jZGFFanZsYVF6bWJxZy1ORHJ5M0IzdzdqdG9McGxCeE9yUGM?oc=5",
+   "source": "EIN Presswire",
+   "category": "Product",
+   "vendors": [],
+   "summary": "Reported by EIN Presswire.",
+   "via": "rules"
+  },
+  {
+   "id": "22b8a04ef181c4b5",
+   "date": "2026-12-02",
+   "title": "HiringThing and PRO Software Partner to Bring Modern Applicant Tracking to PEO Clients",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSUR5OFA5UFctdjJReUllVTdVREVFSkxETi1WbE5nMkExc2VLQnpaQVFqbkVPcXJuM0c5QlMxdHI0Y0J5NFFLZDh0N05IeWx1NEVFcE5DbGVET0tZNXR0b2kyekFwSU5rR1Q5b0VmVUNBdllvbDJseWxmdHNLby1qSFBYSkRzbmdEcEN2V0RzcGJnZjF4RThrMFRLM2d1VXlJcEpSM2RQc3FjWGxpbzFYdVdCMGRGN3RucTRGeTZhOEQ0Zw?oc=5",
+   "source": "HRTech Series",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by HRTech Series.",
+   "via": "rules"
+  },
+  {
+   "id": "aa8c53ba42b64136",
+   "date": "2026-12-02",
+   "title": "Joveo Introduces AI Sourcing to Enable Continuous Candidate Discovery Across Its Agentic Recruiting Platform",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQUF5R3Q1ZE9XQXVWNy1SVnpvQ3JyTVlkaEtFSDJGbVFGR1p2RHBtc3hnQnNxaEo5aWhxemV0YUhmTWwtRWhiUWtPeEJ0cGZrRXFLWHZnbHNRN2E1Rjd2dXFlb1RKQlpZMThHSWtIRE9JNDh0WVJsXzZzTHVfX2x0WGZqWEd6aGxWMXBPcTVQMEN3Y3dpRVJzT1ptZ2pJMHRzZ3NmZlNKbkNWYzBOa0U5bzRpM3pKRVNZUm1WRHl1Ui1UNThWQTNBZEN6ODBVTndVTlhUcjl2ODE?oc=5",
+   "source": "Market.us",
+   "category": "AI: Recruiter experience",
+   "vendors": [
+    "Joveo"
+   ],
+   "summary": "AI: Recruiter experience: Joveo. Reported by Market.us.",
+   "via": "rules"
+  },
+  {
+   "id": "a54aab13b0129ed2",
+   "date": "2026-12-02",
+   "title": "Joveo Launches AI Sourcing, Bringing Always-On Candidate Sourcing to its Agentic Recruiting Platform",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSHJnc0pXWmtqTXBCTDYteWN5VGtGa0ZQUVZXek9NS2RhX09zT1V0WUNpLS1iRkZoQ2prMkdSdFhvaGFOYmtYU0h2U1NyaG1ycnJhVHRoVF9obXozWE40R3c1RFQ3a2FCVGxTMUhzNFZQMVRxVWRjbG9TMENaSFJhUUtKRnlMNHFmX3JFYXhqdXRhbWg5TXdEMmtqSk43VVZEV3htQ2Qydmd2VmhXZmhpRjk1UEV6UkhPSTVvWEdVMVJVR2c1a0o5S0hSN0pvcTlkMHFEdks0LTY1YkNTbnFXWFAyQ0pGTG8?oc=5",
+   "source": "HRTech Series",
+   "category": "AI: Recruiter experience",
+   "vendors": [
+    "Joveo"
+   ],
+   "summary": "AI: Recruiter experience: Joveo. Reported by HRTech Series.",
+   "via": "rules"
+  },
+  {
+   "id": "e19248a84b868e36",
+   "date": "2026-12-02",
+   "title": "A New Era of Recruiting: Talent Acquisition Agent Is In Early Access",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoMGpPcWhMVG5YdHZOYVcwdW13NXRGRUEtNEpua0c1U3pzSWlSRlFUUVpzVnRxeWlPVjMzUWtTdTFuczlUNlc1X1ltTlBQVW9acVZaQlduNndoZ1BOWTg4VDFnSUttYkVjU3ZsNQ?oc=5",
+   "source": "Workday Blog",
+   "category": "M&A",
+   "vendors": [
+    "Workday"
+   ],
+   "summary": "M&A: Workday. Reported by Workday Blog.",
+   "via": "rules"
+  },
+  {
+   "id": "a7fc5941e85da44a",
+   "date": "2026-12-02",
+   "title": "What are the 10 best tools for employers to engage early career talent?",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLTBIMnEyeUxTNXV1am1qdFg2aTh6Q2ZMUlFOVjBOOEwwNWJhbUVYUjhDSldmQ3hlQnRVTndiekdVVzZ2b2ZPRVVHeW1Hb2ZSaHY1eVpQX1hhVHptdnk1LVlubHNnb0dWd1lTWEdrSk1IdF9rMVhESFd0RjVScDgyeVltRDNOckV3YVgtR0s0UEFlZUMyN2N0MEM1NmRXV0NfVHMyZ3R3YUFBa1IyaVdnRnBpWExqSWpQT1JN?oc=5",
+   "source": "College Recruiter",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by College Recruiter.",
+   "via": "rules"
+  },
+  {
+   "id": "5df4b7a9a25134a7",
+   "date": "2026-12-02",
+   "title": "Colorado’s New AI Hiring Law Creates Significant Compliance Considerations For Employers",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPT0N5T2ZmTndvVlRrMEZzd0liTjJaSkd4WEtxZkhrV0NCeVlGR1NRYTZKQjVQZlJyWnJ0STVoNmVkQTFzZi1NcG10cGpESmFJR3RiUVZ0VW9VT29PSDFmQi1hbm1mdEF0WTJ0OHhraU0wN2lLdXYwNnV6XzQtQ0RiSGJTTWQ4dGJ1ejJwSWFyZkRoSHd1Y3FzRkg2MW5IUlpGTXhPYVRmM1p3RThLZGhCRGVMLUpIaEVSdXRZUzhLTnE0ejgxRDExZFAwRHZRa2hPN0NOaW93S0dRNGJvY3N4aDFsaG5uTWVtd1JhT1FB?oc=5",
+   "source": "Legal 500",
+   "category": "AI: Regulation",
+   "vendors": [],
+   "summary": "Reported by Legal 500.",
+   "via": "rules"
+  },
+  {
+   "id": "faea80c27f6c0bb8",
+   "date": "2026-12-02",
+   "title": "Best of HR Tech/AI 2026",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04TUhUWEIwcVV1YnpZTndLdE9Pd1VfMk0xWjgxVDlvWndhWTc5akxjWGpHZGdaVzJ5Skg5R0NOdFFtSXlnN2hPRTk5OXhuQjZk?oc=5",
+   "source": "HR Daily Advisor",
+   "category": "AI: HR orgs",
+   "vendors": [],
+   "summary": "Reported by HR Daily Advisor.",
+   "via": "rules"
+  },
+  {
+   "id": "e5995cff3f123f7a",
+   "date": "2026-12-02",
+   "title": "3 things HR tech buyers wish vendors would stop saying",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaHBDbWhyWE9kQ3lEN3p3Qko4QklrdHpOWTFXX3BJdlRPZ083OWJVUl9rMXJhVHBPWU1RX243bkpCeVN0YjZqQmtnZlY0bWZwcWEtT1k2Z3pzZU4wa0x2MmpvMlI4OXh0Y1g4M1VFaDV1LWN5OExsLTZCUmNjX0tQUlA5Q1V6UQ?oc=5",
+   "source": "HR Executive",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by HR Executive.",
+   "via": "rules"
+  },
+  {
+   "id": "a9bf263048ed880c",
+   "date": "2026-12-02",
+   "title": "The Technological Rejection: Why TA Professionals Need to Mind their 1’s and 0’s",
+   "url": "https://www.ere.net/articles/the-technological-rejection-why-ta-professionals-need-to-mind-their-1s-and-0s",
+   "source": "ERE",
+   "category": "Other",
+   "vendors": [],
+   "summary": "An ATS keyword filter reportedly rejected a hiring manager from his own team's opening. Three lessons on screening technology, validation, and liability.",
+   "via": "rules"
+  },
   {
    "id": "57df19654b704341",
    "date": "2026-12-01",
@@ -21,6 +137,17 @@
    "category": "AI: Recruiter experience",
    "vendors": [],
    "summary": "Reported by Naples Daily News.",
+   "via": "rules"
+  },
+  {
+   "id": "b25a0e11e6508eec",
+   "date": "2026-12-01",
+   "title": "HROne Concludes HR Tech Atlas Summit 2026, Highlighting the Future of HR Technology",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUmRScG5yYWpjX2hXaFppSXhCeUFmdjJKbHh0VjVfNEl4S2JpWUlMNHJUV0w0M29tUXZHblVuNFU3SkszQWJKRnpDMVA2V2QyNzg2TFdsT0VoX3ZMVmRMS3ZSWGVfZTE3Qzl2bXd4VzV1S1Y2NjdDcVJjMlZodk9ZaEV6cmN6OWk3N05rd1I3X2llLXQzYm9NN1ptSWdxT3d1Y1ZsTVMzUVMyOFlCa25VMENDQWhWSEpRUlltdGQ0d3ZXSUtab1piWk9lM2RaS0MtT0Nhcw?oc=5",
+   "source": "First India",
+   "category": "Event",
+   "vendors": [],
+   "summary": "Reported by First India.",
    "via": "rules"
   },
   {
