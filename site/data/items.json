@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-04T07:58:13+00:00",
+ "updated": "2026-12-04T20:53:41+00:00",
  "items": [
+  {
+   "id": "ff99aad462107044",
+   "date": "2026-12-04",
+   "title": "From HR Operations To Workday Transformation: How Rohini Tirumalaraju Is Making Workforce Technology More Human",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVEVmRWRvNkMtaHRiM2o4MlZSMXZGa2NwVGxzbUhVNjlTdjVTRHlua2FsTWVjT3kwamxOVHN0NG9LTmFQSjJib3FJYWl2Um9wSm5lQks5clNNMXRtejNIZnFKT0t4Z1h6MnJqUW1ydjhfUXd1VkNKSUppRFRZNm1Qb0dmYzQycG1UcmtDeFlJOHBnLTJtSVJ1U0lhc2VxNmd0LWVqbHdoMFpRd3o1LTFIenk1clRQa1NTOENUOUhaNTJGd2tOQ045b3MyNXJ0d1dEaTN1ZlhUdGNrYTI0d2NzOEpHakRUMnc?oc=5",
+   "source": "Outlook India",
+   "category": "Other",
+   "vendors": [
+    "Workday"
+   ],
+   "summary": "Other: Workday. Reported by Outlook India.",
+   "via": "rules"
+  },
+  {
+   "id": "a7c9ee6c00bb239c",
+   "date": "2026-12-04",
+   "title": "Talentech Acquires Jobylon to Expand HR Tech",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnR6VWxrNjFpeG1pV0dmeXdSS0VkSFhsQkJGczQ2MGdydUNsa1lZMUl5X19QZmhtOWF2NlRIVVNJb0FuYTdzZ0JQQnFqOFlZSlhSYWlJT29Pa2NyRnB1LUxWQU56OEx4QzlwZGlCbVBVX3NzOGtoaG5mRm41X2QzMzhFdC01STJLcW5yN1JMRmg1UQ?oc=5",
+   "source": "Briefs Finance",
+   "category": "M&A",
+   "vendors": [],
+   "summary": "Reported by Briefs Finance.",
+   "via": "rules"
+  },
   {
    "id": "ac9bd878c4f1f8e6",
    "date": "2026-12-03",
@@ -251,6 +275,17 @@
    "category": "Funding",
    "vendors": [],
    "summary": "Reported by Socialnetlink.",
+   "via": "rules"
+  },
+  {
+   "id": "75ad323531e96678",
+   "date": "2026-11-30",
+   "title": "Can Employers Be Liable for AI Hiring Discrimination?",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS29zUGx2dmNlU2dMOEYyYXBySy03dW8zZVUyN3FWdF9zRHNWUUo2U1VVelNacF9tcHROZHpLY3c0cWtuWkpmM095TUNhYzJFR2VaNGhXeUF3THM2c1h4ODBka0pveFJVY1VtMTk4WlZvTzhaQlRobGdzcWF1a25OU3dhUDZEcnpzQnlKbVN1bkMxTnZzaDJBd0dlaw?oc=5",
+   "source": "Yahoo",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Yahoo.",
    "via": "rules"
   },
   {
