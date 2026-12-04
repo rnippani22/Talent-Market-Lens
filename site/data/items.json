@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:29:44+00:00",
+ "updated": "2026-12-04T07:58:13+00:00",
  "items": [
   {
    "id": "ac9bd878c4f1f8e6",
@@ -10,6 +10,39 @@
    "category": "Product",
    "vendors": [],
    "summary": "Reported by EIN Presswire.",
+   "via": "rules"
+  },
+  {
+   "id": "09387b0b7878d371",
+   "date": "2026-12-03",
+   "title": "Mimi Is Here: ATS Mako Launches AI Recruiting Agent That Turns Applicant Conversations Into Booked Interviews",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQ291ZFdqbjdKeXF0SDRmS2Vkc2UzTjJkUkpkXzUxMGJSMjZCX1pGbVBNY2pYY3RxTlpUdERlUUYxeEp1OVZMaWw3V2stYlVqNXdydEZMZTEtTTJlRDdmbzRHZE00dGhSemZXbVRSSml0VFdKTS0xYXRsalZyRkl2MDY2bGJtd25BeEdpaGVwQmFNN21mNU9qWlpBUWwyODJTOXlTRUUyQlRVN1ViWTdyS1BvVnFOeDlaRnAwRmdvUy12WFNpVXZMc2tNbDhiMW1UcllDcGVsM2ZFQlkzVEhhT0IzZmhsMTU5RkYycnhMdzgtbjc2amtZZWc0OEczRW8?oc=5",
+   "source": "StreetInsider",
+   "category": "AI: Candidate experience",
+   "vendors": [],
+   "summary": "Reported by StreetInsider.",
+   "via": "rules"
+  },
+  {
+   "id": "cba939aa6a4fbcf6",
+   "date": "2026-12-03",
+   "title": "Mexico's AI Hiring Rules: Data Law Leads, Bills Pile Up",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd1MwY2xlZ2NwYmxSTmg4ZWRRS2RsbzVpaFJibV9Nbjk2ZmwwNE1XeXA1TzdnR1RMN3dXZjZVbFpWbnF0MVZmeTNsdGV6azR0NU1rMUFfMzk5RVVhWm9DUGFoTWNYRXEtU0lyYTJ1ZXJ4eTVJa2VSNGdCcl82aVVCbmxteDNncmVXSm40b29wVVNCbU0?oc=5",
+   "source": "Mexico Business News",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Mexico Business News.",
+   "via": "rules"
+  },
+  {
+   "id": "e38ff4202a5928ca",
+   "date": "2026-12-03",
+   "title": "2027 Wage Talks, HR Tech Budgets, Training ROI: Week in Talent",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNalVIVy15dTk0UU1MNjlLcEJQN1ZCbzVoSWo1WmdEcmlIaEdEN3Zia2g3VmE4VUpzMjg2OVp2c3JLOGpMektSNTh2MTYzWTFpUzB5Q3RpVjVrWHhRS19ockszc3JGeWxBM1JrdUhhNnU0LWRJS3hqYXFTU1hfVnFFWVpwS0FWZDB1NFpDNjViVnJsb0JIajVWVzZSY1k?oc=5",
+   "source": "Mexico Business News",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Mexico Business News.",
    "via": "rules"
   },
   {
@@ -148,6 +181,17 @@
    "category": "Event",
    "vendors": [],
    "summary": "Reported by First India.",
+   "via": "rules"
+  },
+  {
+   "id": "4794ec46d256424a",
+   "date": "2026-12-01",
+   "title": "HROne Brings HR Leaders Together at HR Tech Atlas Summit 2026",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM0dINDNfSUc4Nk5KeHNWbWQtc196NjdtRDFhbmlSZDRtTWtzOXFpWWxlYUxSNGdROTIzeXFYd0Nad3VCUDR0UDdfRmotaHZYRWNlS2VIY0pjVDlCcGdiVml4bDJ4VXNvVDE2M2JnN3gyS05fWlJsWFUzUDJrZEd2YklkbFdqbFJtUVJGb2xtUmQ3NmQ3SDJEN1BOcFdxWDhZbVFQTHpUWlJ1ZUU?oc=5",
+   "source": "Ahmedabad Mirror",
+   "category": "Event",
+   "vendors": [],
+   "summary": "Reported by Ahmedabad Mirror.",
    "via": "rules"
   },
   {
