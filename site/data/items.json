@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-06T07:39:55+00:00",
+ "updated": "2026-12-06T20:35:24+00:00",
  "items": [
+  {
+   "id": "1990396a9483a16c",
+   "date": "2026-12-06",
+   "title": "AI hiring boom could reinforce gender biases unless companies rethink recruitment | Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV2F1VzhudTFpVndWRDJGQW9lVlBqaXhxb0pwOTdkQjNCU21yaDQteFJ1bzJyc1Z2Wlc0MDdTdnh6dmF0NVplYk9NTkdEd1p0N0xSQ2h0MGFJejA5eUFZaGVlRUhsUG1mZGVFcURpbXNGWk8zNEE5ZTJ5VzI1WlQwQi1jSTl0aHFmRVZuUTZ0OXBrSnZ4ZEVCazB4bGxBMTRURTlfSERfb2FMOVU5ZDB4ekxNcDBMelRuRzRDZFFHWE5DTld1QWtkUTVVbUtLczFiYWtnUXY3Zk40T2o2SmtPRlFEbG5jSk1XTlZGatIB8gFBVV95cUxPS19iTFR6eEw2UHpCOWRzNEwwbXk0ajJZbVZNR1FYNXFORVdjYnFvckhEd180TmtvcWdScDVocl8wZGdtQTdwNnhzT0RMWjJxWmk5UHpXS0ZtNGhMQTh6QlY0YV9SSFlTSmpsa25PRjFjalZzemJLUTFJQmNoQjJnUURKZmtDNUNMUkE4Z1VkUXVzcUxFYnZqWjJjOFRPcFQtTU5fZmE1RXpzZlRSdndYcXF2R0FyejhLNnhmOGxiNFhDQWpUbnc2Q2RpWGo5bTlCWThxdngwR2F3a0I2dTdyOWZ2TVJRX2l3ckpyNUZodGFvZw?oc=5",
+   "source": "Hindustan Times",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Hindustan Times.",
+   "via": "rules"
+  },
   {
    "id": "928330cdbf90c787",
    "date": "2026-12-05",
@@ -80,6 +91,17 @@
    "category": "Other",
    "vendors": [],
    "summary": "Reported by Mexico Business News.",
+   "via": "rules"
+  },
+  {
+   "id": "a007c1617b9e323a",
+   "date": "2026-12-03",
+   "title": "EDPB Targets AI Hiring: Fines Up to €20M Under GDPR",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNemdWTm5JcnFaMFpyV0YtN01SSXFRY3RLUF9XZVRQOFYwd3laM190cl9MVEpQYnJYQjZUQ2k1c215OU9GelpIM0NRdnJGa0J1V0NCdzc2QmdWYWtVeXBrVUliMkFRVllLQTJOU1lVVGxiRmpyMTdIdVFod2lDWGpkYmZjanpCTmp6WXdncS1nMDNlZTJocU5J?oc=5",
+   "source": "shattered.io",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by shattered.io.",
    "via": "rules"
   },
   {
@@ -188,6 +210,17 @@
    "via": "rules"
   },
   {
+   "id": "ddc47a811741aa93",
+   "date": "2026-12-02",
+   "title": "10 Best AI Recruiting Software Platforms (December 2026)",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkSVJIdTgxUU9rNmhzNkI5LTIwU2thMGdkaVcxTGdQZWNiZHFHLVZZdF9ETGYzYVpiSFF0OUk4Ym9xdnp5V0pPN2RXYVlFcThydlBj?oc=5",
+   "source": "Unite.AI",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Unite.AI.",
+   "via": "rules"
+  },
+  {
    "id": "57df19654b704341",
    "date": "2026-12-01",
    "title": "Only 5 percentage of Resumes Clear the 80 percentage ATS Mark: What 8 Lakh Resume Scans Reveal About Why Indian Job Seekers Get Filtered Out",
@@ -229,6 +262,17 @@
    "category": "Event",
    "vendors": [],
    "summary": "Reported by Ahmedabad Mirror.",
+   "via": "rules"
+  },
+  {
+   "id": "c0e71594089365c8",
+   "date": "2026-12-01",
+   "title": "HROne Concludes HR Tech Atlas Summit 2026 with Industry Leaders Redefining the Future of HR Tech",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMm16bkYyc3RSdE5EYnhfVHhNVUdoa0JiQjFFVnJ0QnlvVFg5RXo3U09Wb2NhbW1MMFYxOHE0bTdVNEtoN1FpRV94VEJPa2piSXdUZXYxc002VW5QbFBUcTVoTmEyUlF2MEV2YWFhOEFCN3NrT0ZETXV5MVF0ZHNIYVV1ZzBGQlR4ZkR4SmQ3djdZbGY1WlFnN096ZWRyZTFPTG9UaTVEOHdtVUMyR2FZMzRhalJ6RGRTdWZPc0tBVlRDcjVXMWtHSWU4VjdhU1pQRkJn?oc=5",
+   "source": "Loktej English",
+   "category": "Event",
+   "vendors": [],
+   "summary": "Reported by Loktej English.",
    "via": "rules"
   },
   {
