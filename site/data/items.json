@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:35:24+00:00",
+ "updated": "2026-12-07T08:19:55+00:00",
  "items": [
   {
    "id": "1990396a9483a16c",
@@ -102,6 +102,17 @@
    "category": "Other",
    "vendors": [],
    "summary": "Reported by shattered.io.",
+   "via": "rules"
+  },
+  {
+   "id": "14e85f090f731f39",
+   "date": "2026-12-03",
+   "title": "AI hiring freeze on youth would be ‘stupidity’, says Macron",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON3hjQXZoMGtHc2V3UFdDTEZSS2dydF9xeGJBbnhsRTdMNTJ2NkprYWVGbHptVGtySmY3aTA3QmdpWVZpRXBldTd5bE9uWWdmejRXcURsU2V2NlFuSjVldXlOTEp5ZWM0Z25BdkZCcnRHR2FVSzJEQklEc2l2ZXB3NVp5b3JGM2JqcVdReENMaE1ZSld3bEo0bzVXQzd0bHJudkFNVUhXNjBHWFk?oc=5",
+   "source": "TimesLIVE",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by TimesLIVE.",
    "via": "rules"
   },
   {
@@ -218,6 +229,17 @@
    "category": "Other",
    "vendors": [],
    "summary": "Reported by Unite.AI.",
+   "via": "rules"
+  },
+  {
+   "id": "501a34ac745b5513",
+   "date": "2026-12-02",
+   "title": "IIT Bombay's Rs 2.2-crore placement offer puts Agentic AI hiring in focus",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdlVNZmdZcFVrVTdESlFzWjh1VTNpZndNUVR6bFBZeEliX0czSWwtQXZMY3g1Mng0RkJhaDQ2NTB0Rk1vM2FLZUpKR0pkN0xOT3BYNktPMGdJNGpYYXBNQnY4OWo0bDZvY3kxSGk0dHVqQnNPTEl3MnM3aXFwU2NrSm91MGVjV3J4Zy1aMnhBc0E2bFRBZlVrR2JCdDhlVWl0RG01c3pvNWN3UVFnWUZsT0g5cXctaGtMSjNDRmJwV2NSbC0tVnBJ0gHMAUFVX3lxTE9KVDktWnozLUhpbFIwWE51NzVqZjZhbTBRMnJGZ2taSll4THI0UDNuc1F2WDgtbzNCVzlwZmgtOEFwY282TXg2SzVpUVJhaGYwMnJOR0VyMlBiN25zN3BaQVUxRkdiV1MtTnV5TG9WNkNRNG5CZ3YzcldjZnhHR1Zla2dFVXBVWHFEUHltV1h4bHlHQm1VRnlDY2tSZ3JWSnBiZVM1X1VOMWhINkMtMkQ2cXhZZlVLR2xRMXk0NUo1Zm9TbEZVNzZnQ01KYw?oc=5",
+   "source": "India Today",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by India Today.",
    "via": "rules"
   },
   {
