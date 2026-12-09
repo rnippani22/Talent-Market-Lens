@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:33:15+00:00",
+ "updated": "2026-12-09T11:30:04+00:00",
  "items": [
   {
    "id": "22d8a4c353d705bb",
@@ -21,6 +21,17 @@
    "category": "Other",
    "vendors": [],
    "summary": "Reported by 재경일보.",
+   "via": "rules"
+  },
+  {
+   "id": "d986522acba8fd38",
+   "date": "2026-12-08",
+   "title": "Survale Wins Brandon Hall Group Gold Award for AI-Powered Candidate Experience Analytics",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUWx1aU5hYVRUUms3U2pHUklfRENmWVFlWUh2ZUplU3UyZ1o2V2p5TGVsczJULTBQSURyOEYtWFNseURDTTd0YXNwamNKNVJUdHZOcHBNZGJraC1fSTZCZnEySnNwd3ZQNVp0TU03UTdaVW1OeTMwXzdzSXlUNmxpazdvU3NJMkNFbV8tVVlxR1QyMWFYZ1REZHZkOWxDS3ZxMW9BNkYxLWdnM1FpeFFBOTAzWDltRTJkOEZYaWVxNm9jZw?oc=5",
+   "source": "citybuzz -",
+   "category": "AI: Candidate experience",
+   "vendors": [],
+   "summary": "Reported by citybuzz -.",
    "via": "rules"
   },
   {
