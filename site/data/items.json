@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-11T15:12:20+00:00",
+ "updated": "2026-12-12T09:39:11+00:00",
  "items": [
+  {
+   "id": "9de682afa600e3a3",
+   "date": "2026-12-11",
+   "title": "Protecting Candidate Data in the Age of AI Hiring: Why Businesses Must Review Their Insurance Policies",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTmNtSE1TYXpRcDY3N08yWXdTZ1pzYXB3VkMtenZMQTVqaHdIWnA2SkRFN3ZFU2UxbldvSEk1V25fTWR0Y0MxanhaNUppSUFKZjNxaWF6MGtUVi1oUlMta2RCODMxODRqVXpPTmFobWw4REhvT3VyX1VQaDB0QUE4UXQ2UzhUZGxJT2xDN2VVb1JsYnVaRmVJVjhNWHlqb3lOY0FtY1lRRjcwVDVUSFh2UllUc0phdTc0UVdoS3M2WmxLVTZU?oc=5",
+   "source": "Tekedia",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Tekedia.",
+   "via": "rules"
+  },
   {
    "id": "b0c4becc2a9eec2e",
    "date": "2026-12-10",
@@ -131,6 +142,17 @@
    "category": "M&A",
    "vendors": [],
    "summary": "Reported by Staffing Industry Analysts.",
+   "via": "rules"
+  },
+  {
+   "id": "2235070e8294be80",
+   "date": "2026-12-08",
+   "title": "The End of the AI Interviewer",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOHYydDdOVy1mVjIzRDZhVWFTUHFzbXlJV1hWOVlJbDZaUnFoVXZRTnhDYlBvcGFOQ2I3QVlsVzBmekRiUE1EckNJTXJONzROVThoYkNBa2NEamg2NTdTS0hPSndmRHpHSUxsVm9rMTQtUmZhMlA1ZWlMZUlid0FnVkxtYjZlT1pNY0lRVDdjcjNhTU1SRFBkRW5VN1pnaE9sRDh0ZWQxLWI3SDRJZEhIQWtERmlKOVlsNkHSAboBQVVfeXFMUDh2MnQ3TlctZlYyM0Q2YVVhU1Bxc215SVdYVjlZSWw2WlJxaFV2UU54Q2JQb3BhTkNiN0FZbFcwZnpEYlBNRHJDSU1yTjc0TlU4aGJDQWtjRGpoNjU3U0tIT0p3ZkR6R0lMbFZvazE0LVJmYTJQNWVpTGVJYndBZ1ZMbWI2ZU9aTWNJUVQ3Y3IzYU1NUkRQZEVuVTdaZ2hPbEQ4dGVkMS1iN0g0SWRISEFrREZpSjlZbDZB?oc=5",
+   "source": "ETHRWorld.com",
+   "category": "AI: Recruiter experience",
+   "vendors": [],
+   "summary": "Reported by ETHRWorld.com.",
    "via": "rules"
   },
   {
