@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:31:32+00:00",
+ "updated": "2026-12-13T21:43:21+00:00",
  "items": [
   {
    "id": "9de682afa600e3a3",
@@ -21,6 +21,28 @@
    "category": "Other",
    "vendors": [],
    "summary": "Reported by The Pioneer.",
+   "via": "rules"
+  },
+  {
+   "id": "4a5589cf48cd1f89",
+   "date": "2026-12-11",
+   "title": "AI Hiring Rises 20% In 2 Months, Hyderabad Records Highest Job Growth",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQy1aZHAyM0NaaktNM3RPTGMyTnd0cUZoS3VfX3ZfZFhIMEdTUnVxZnM3WHA1VVlDVVpvVE5RdWtSSDZ4ckNtVmk3Y1ZGeUpRWUtrOXJPVWFkcVdxQm1CUDBDQkgya2ZmZDNGWmhlRU5SUmhaSkY0V0NRWEJHOFBEOVlYWmp4OW11RFJYdEtuUTQyRy1kVmV0YUlYODNUeXZuOEpIMmotRkFRZ3YwMFZyc9IBuAFBVV95cUxPTDhwUl8xLVBtN2ZENWZIWTRkMHVKU2NDeklMZ190ejIzdHVIOG5xc3VIV3RmM0REejJjd0R3bkVITnp5OUI1TEM4OThQb2R1TE1IeVVpQlVIN2RPSmxTZFF5bGk4dVd2QWttcHNaMWJRY2U4b3laSDFkc1BUWGxYSU9PQWlIQzhqaktjN1ZlR2RXTHNfTDRxWjczWFFqV01WNWNaVXlobW9vUnZ4Qm5oRnpWa0ppeFMy?oc=5",
+   "source": "NDTV",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by NDTV.",
+   "via": "rules"
+  },
+  {
+   "id": "15741d082522a37a",
+   "date": "2026-12-11",
+   "title": "From Paper Forms to Portals: How HR Tech Is Changing the Way Companies Run Employee Health Cover",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYS0ya3FsbFRvNmVBMU9FdlQ4Q2NLZC11RnNmZ3NrZERvOENtdjgzVW5lbzZQZUJ2VGF0OFNWaFhPbkVjdUlNLXhSbWtQVTFuY1FLa20yOEE0azY3WUdoeTlOQmw3MzhzeUxpbWpuVVFHYTdENUM3LUtuT3ZNeW82bG4tOFhYTUFPXzZydER2OGZaVnM0UnJfd0lSRmVrNUIyWFpDYnJtSXVrWjN6REVUWVdyd1IxVzJ4bGJraWlvVUVfTUk?oc=5",
+   "source": "Elets BFSI",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Elets BFSI.",
    "via": "rules"
   },
   {
