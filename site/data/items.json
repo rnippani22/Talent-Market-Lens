@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:39:11+00:00",
+ "updated": "2026-12-13T04:31:32+00:00",
  "items": [
   {
    "id": "9de682afa600e3a3",
@@ -10,6 +10,17 @@
    "category": "Other",
    "vendors": [],
    "summary": "Reported by Tekedia.",
+   "via": "rules"
+  },
+  {
+   "id": "69b137a64389be03",
+   "date": "2026-12-11",
+   "title": "AI hiring picks up pace, Hyderabad emerges as top metro for job growth",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1RRN2ZLUlZrSDN2RDluUDlaLTQ0UzN6YTJ6V3B0RElVeVdOSXJocFV4a3U3WTZKUGFBWGozNXc0NW1obTRzRkF5Q052TUVsNkc1XzR4dGhNTVZsVU53R05zRjRraFNldmtRQ19Dd0RwSzBIaXNtZUQ0U19uZFFkcUdubW9vXzNWdk92aUpMWXY3WHZIVHlIdVVwdzdITndXWnpLMmNEemNMeXPSAbgBQVVfeXFMUFNPdWcxNk1QX0t5N2dOVHFiUVJNQjczN1NFdHpWaF9fdGlMdkJUU0VvX3NfOHBBRjJoZ1dQWVFjRGtqaHQ4cDBrMGRHcmg5QzMwZ1hTYktqWDdHZGdjdW5OTzJtNHVsNnZVQ0NrZnZkYWgwZTB5TVVtX1F5YUMxMDZ6NVR1cGlRcDlFQzJVNkRicUprT08zWlNXTFBoVGdBZkRLd1JLbDR4TkRIRTVfbTh6M05XVjlNaA?oc=5",
+   "source": "The Pioneer",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by The Pioneer.",
    "via": "rules"
   },
   {
@@ -153,6 +164,17 @@
    "category": "AI: Recruiter experience",
    "vendors": [],
    "summary": "Reported by ETHRWorld.com.",
+   "via": "rules"
+  },
+  {
+   "id": "f64dcf7b0f353710",
+   "date": "2026-12-08",
+   "title": "radEmploy raises $2 million to build AI hiring tools for medical imaging",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTHlUaUhGckdNTHo5R3BYb3JoVU5fQXVkb1pDWDZZQ3FCdjF2MEpvcnhqcUtlSVRoQ05LZmNwM3pLbGZXemZZSTh1ZnQ3NElBVTFTdWxJbVRsYktKTmx2MXZreDFNenRPUkN3d24wX2Eza3JjNHdFM2dOMEdjb01GNnl0Vmt0WHBNRUJkbzlJd3lLLWlpN0tHZkp3b2pJVUhrSlZHUE02cXE?oc=5",
+   "source": "Superpower Daily",
+   "category": "Funding",
+   "vendors": [],
+   "summary": "Funding: $2 million. Reported by Superpower Daily.",
    "via": "rules"
   },
   {
