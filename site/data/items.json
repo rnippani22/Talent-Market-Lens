@@ -1,6 +1,68 @@
 {
- "updated": "2026-12-17T13:11:14+00:00",
+ "updated": "2026-12-17T22:08:14+00:00",
  "items": [
+  {
+   "id": "c0f55b23ca38ccae",
+   "date": "2026-12-17",
+   "title": "AI Recruiting Startup Kello Raises $3.71 Million Seed Round",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZUluRzJRbktldl82UUR5WFh4RkpPdFRfWjlLRlRFUG8zcGEzS01IWlVSNlZNcmtYRWNPOEpfOXJsTzY4WW5BcHlZdXpHZDlZWmVyS2VnR08yTUw3YTJPb1YzeHFZNllxVmFENi00V0w1Nk9FSDRLdk5qajNWMlVNX3c5cDl4OXBpc093aU1UN0EtbTFsd3JOZDdBSWVRSmd3VENsS0J4Q2g2dDBIUGM3Qw?oc=5",
+   "source": "HRTech Series",
+   "category": "Funding",
+   "vendors": [],
+   "summary": "Funding: $3.71 Million Seed. Reported by HRTech Series.",
+   "via": "rules"
+  },
+  {
+   "id": "2f944630f53763b1",
+   "date": "2026-12-17",
+   "title": "AI Recruiting Startup Kello Raises $3.7 Million Seed Round Led by Peak XV",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdVA1TXl3WmhWMjZTVDdXVTg0SHE2UTNRTWpKWTRtWW1kaDNwWmVXdFc2Unh2ZzRFNWtOaEMxOFpscWZVdWN5VG1WdkJRRElLclV4YTJmcHFsVjhTbWgwYWRzRUd3dGVQZ1FjdnFfY0dBdVFELXdWMEIxMnBmdzhKcFVfNlI4YmgzTDd1QXB0bmZ1a1RmbmhvSW1MT1NnWFE?oc=5",
+   "source": "NewsAffinity",
+   "category": "Funding",
+   "vendors": [],
+   "summary": "Funding: $3.7 Million Seed. Reported by NewsAffinity.",
+   "via": "rules"
+  },
+  {
+   "id": "b4e96ac04d0c588f",
+   "date": "2026-12-17",
+   "title": "Phenom Named a Leader in IDC MarketScape: Worldwide Talent Acquisition for Enterprise 2026 Vendor Assessment",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPR0paakZQTEU1SzBDVENra2VsLWl6bm1YNkVrRkhSZnN4S2ljTWdWdVFoeDh1Z1p0Vlh2MUJleGxOWUhiYkR5RW5WeElkUU1heHVrY1dBZHRYTzQzZU1xLUUxQXRZOTZLc2xfMlhVWGZidV9aX3FpUDFLcHk1aGc4alJfOUYxNF9JakVDS3hLYlJnWUZYUjIxc2RDdzkyS09MeTd5d05TY1dGS0ZqRks1ejA0aUEyRnNwd3lBZGtQZkdoMk9PdEpQeVJOb09qaHZfTGRITTlwTGl6NkRBMUZTb1ZuOUU5dlVkbFlRLUN6Y1VGSldyRjh3?oc=5",
+   "source": "Business Wire",
+   "category": "Analyst",
+   "vendors": [
+    "Phenom",
+    "IDC"
+   ],
+   "summary": "Analyst: Phenom, IDC. Reported by Business Wire.",
+   "via": "rules"
+  },
+  {
+   "id": "807f1edcf66d6f70",
+   "date": "2026-12-17",
+   "title": "What is slowing time-to-hire?",
+   "url": "https://www.hrdive.com/news/what-is-slowing-time-to-hire/886186/",
+   "source": "HR Dive",
+   "category": "Other",
+   "vendors": [
+    "Glassdoor"
+   ],
+   "summary": "Moving from interview to offer is taking 26% longer now than it did ten years ago, per a new Glassdoor study.",
+   "via": "rules"
+  },
+  {
+   "id": "ce7b8b646f857058",
+   "date": "2026-12-17",
+   "title": "Is the holiday bonus disappearing?",
+   "url": "https://www.hrdive.com/news/is-the-holiday-bonus-disappearing/886140/",
+   "source": "HR Dive",
+   "category": "Other",
+   "vendors": [
+    "Glassdoor"
+   ],
+   "summary": "Glassdoor reviews &ldquo;often juxtapose holiday bonus cuts against record profits or productivity,&rdquo; the company said, pointing to ongoing workforce tension.",
+   "via": "rules"
+  },
   {
    "id": "9649e1acc9113f85",
    "date": "2026-12-16",
@@ -100,6 +162,17 @@
    "category": "Other",
    "vendors": [],
    "summary": "Reported by PC Tech Magazine.",
+   "via": "rules"
+  },
+  {
+   "id": "28e75f531be712fe",
+   "date": "2026-12-16",
+   "title": "Kello Raises $3.71 Million in Seed Round Led by Peak XV to Expand AI Recruitment Platform",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPX2RVUGNrSU5MVlMyOTAza0taUjNUcnhrYzA3dkYwdWNJdjNRNFNjcVpaNVVualk3cUVWVklyUVpjUzRBVV9BeG15THRNVzhhVVE2a1cwb2RtaU50MmRVZnR2QktIS3hBcmZoYmEyc2ZGM01vdTRWUEpLSHpoVjRxdFRqVVlyU0lQOHdfVENGWTdnekNnQ2R6RzF1WHJaNV9UZFdjOWpxdk9LSjVMb3I5a0VacTRuajFZbWx6emNJaEFsZFNFZGxSd0tYaXRlMmxoX3JhLWVmbWw0OHlFY0EyeURSbi0wWVBRdW5ZdA?oc=5",
+   "source": "SiliconIndia",
+   "category": "Funding",
+   "vendors": [],
+   "summary": "Funding: $3.71 Million Seed. Reported by SiliconIndia.",
    "via": "rules"
   },
   {
