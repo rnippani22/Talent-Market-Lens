@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-18T12:51:27+00:00",
+ "updated": "2026-12-18T22:01:58+00:00",
  "items": [
+  {
+   "id": "3dfa88fd7e0fa240",
+   "date": "2026-12-18",
+   "title": "Illinois Releases Revised Proposal on AI Hiring Tool Notices",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVDY1dWg4ZEpvOHZndXVycGtfLS14YWlYM0hqZlV2dklGY0ZOd0FFbEdnWGNwRTZVZ0Fzbjd5a2o5RE05QXVtNEtBZHc5QkFUSFVzYWprWWJoNkdaemFpQi1rR3V1dlVNLXplei1NT05EVFE3T0lnSERNdmNKZEJINzQ2Tk9nVGJDUHVLVkoxR2hSUkJaREFXbzFyZlBtSlF1ekxGNUtuakxvWUtEbXc?oc=5",
+   "source": "Bloomberg Law News",
+   "category": "Product",
+   "vendors": [],
+   "summary": "Reported by Bloomberg Law News.",
+   "via": "rules"
+  },
+  {
+   "id": "6d747e869038b19e",
+   "date": "2026-12-18",
+   "title": "SHRPA HR Tech and Transformation Research 2026 -27: Global Detailed Insights",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN2hYOTJZdVBUX2hiYmhpbXlkS3BrbW9TSERGNWNTbGpqV2poaVZCU3JzNHJPd3BnWVd1RVJfeWJCaGRTcTAtR2FCUEJIYU1YdkVDZ2ZUYVhWV2Y4eFZ6VHBKRU5JRU1hSWluYWxRZGhsVk1abU9rNVBFc0NuSy03MFR6a0ZVUFdNRGJPdVZRX01RZzdrUElsNzliMmpKd2V3a043RHFoMHZpb2JiSFByZEVScGRRNlVpakd3bkNUbXJUQTJVQ2hoeTlrOW1CYXJ4dWc?oc=5",
+   "source": "People Matters Global",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by People Matters Global.",
+   "via": "rules"
+  },
+  {
+   "id": "5e201a50af549205",
+   "date": "2026-12-18",
+   "title": "White House launches AI workforce hub with Workday, LinkedIn, HR leaders",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVkZRbklvU3k2TWJXZ1dIeEJ5NzRGVTBJOGFGVndKd2tyT25LSmlwS1hkMkM3RHpYZkF4N1ppYWlhcEJsLVdVVjBfQzhrX3BiU1B3MFUxNm5GbWI2WnVpbkdhZEIzR1hYYmo2TE5ubUhudi1EZ1pXV3c3WFh2RUN3QTZ0ZThEeTlVTEJJLWdaQUc4eDRBMWZwSW9vcw?oc=5",
+   "source": "HR Executive",
+   "category": "AI: HR orgs",
+   "vendors": [
+    "Workday",
+    "LinkedIn"
+   ],
+   "summary": "AI: HR orgs: Workday, LinkedIn. Reported by HR Executive.",
+   "via": "rules"
+  },
   {
    "id": "c0f55b23ca38ccae",
    "date": "2026-12-17",
