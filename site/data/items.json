@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:08:14+00:00",
+ "updated": "2026-12-18T05:27:50+00:00",
  "items": [
   {
    "id": "c0f55b23ca38ccae",
@@ -393,6 +393,17 @@
    "category": "Other",
    "vendors": [],
    "summary": "Reported by Business Standard.",
+   "via": "rules"
+  },
+  {
+   "id": "46ac78eda3e8cf52",
+   "date": "2026-12-10",
+   "title": "AI interviews, 'sea of sameness' and equity: 3 hiring predictions for 2027",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVGY0YUhoWE1yRm5CZnRPVlBJYjNZUlYyQUwySWwyZ1hRMWxfaXEwdC12YkwyV0FMY1NLLUw5czI3dV9oeUh0Qjc5Q19vajZfUjRWM2FUSmZBaWFuaUppT3UtTld6QU9tVGdPQWxqR21TRkg4aENlRHZob3d2bE9WZ1p5WnlPNnpzbVVnOS16bjNYWThpMkQ4ekF2OA?oc=5",
+   "source": "HR Executive",
+   "category": "AI: Recruiter experience",
+   "vendors": [],
+   "summary": "Reported by HR Executive.",
    "via": "rules"
   },
   {
