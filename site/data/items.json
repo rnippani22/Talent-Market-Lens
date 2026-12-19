@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:01:58+00:00",
+ "updated": "2026-12-19T05:17:01+00:00",
  "items": [
   {
    "id": "3dfa88fd7e0fa240",
@@ -35,6 +35,17 @@
     "LinkedIn"
    ],
    "summary": "AI: HR orgs: Workday, LinkedIn. Reported by HR Executive.",
+   "via": "rules"
+  },
+  {
+   "id": "ab66704da8318ea0",
+   "date": "2026-12-18",
+   "title": "Contrario – AI Recruiting Platform, Recruiter Matching & Workflow Automation",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQl9oQnQ1b29icDFoM1VQWW5raVFjcExDQ1pKSG5STzJyRFFOX210WmZVY09ZVDN3bndiMDB2NE53Y0x2bEo2V3pNUXg3M2NfQ2FZVUxiaEdWSlAtUjN0S3lra0tXLWJYRDhMR3JUbm9jUUdBWFNxcnJHM05mazFYQ2ZsMVQwNDAwRDdWWFJPaHBBRTRvd2FtVzNB?oc=5",
+   "source": "Quasa.io",
+   "category": "AI: Recruiter experience",
+   "vendors": [],
+   "summary": "Reported by Quasa.io.",
    "via": "rules"
   },
   {
@@ -209,6 +220,17 @@
    "category": "Funding",
    "vendors": [],
    "summary": "Funding: $3.71 Million Seed. Reported by SiliconIndia.",
+   "via": "rules"
+  },
+  {
+   "id": "58aad57722baa3c0",
+   "date": "2026-12-16",
+   "title": "Greg Frick - CEO & Founder, Qualified Recruiter",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE00SFk0NmZIWWg5Z0VfTmhRNE4zMERtWGNUWDQ5dTVxNmMxV2ZjUXktZWVUX3F1Si1vZndzRTFMTFg1RVhZ?oc=5",
+   "source": "yespress.io",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by yespress.io.",
    "via": "rules"
   },
   {
