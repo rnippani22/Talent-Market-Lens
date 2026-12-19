@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:15:37+00:00",
+ "updated": "2026-12-19T17:11:00+00:00",
  "items": [
   {
    "id": "3dfa88fd7e0fa240",
@@ -46,6 +46,17 @@
    "category": "AI: Recruiter experience",
    "vendors": [],
    "summary": "Reported by Quasa.io.",
+   "via": "rules"
+  },
+  {
+   "id": "b61d3d51e968ab8f",
+   "date": "2026-12-18",
+   "title": "SHRPA HR Tech and Transformation Research 2026 -27: Global Detailed Insights - People Matters",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORkVyNndQcW5SZXVLUHUyQnNwbzBzR1NJZHNqRk5vV2RPSUdHSWtDZ2hPNVJ4dy1qZGFZaFNZeWJOUDRldDNyX3FzaVMxSTlYdHRsM01GbWlBM2ZwLTViYXc5TjYtLW5LbjZHTDRSTUdEZHI5UUQ4eWEzLXNwOHdVRkx2TkZ2SUk1bFZEVFFiTXFNLWZsVG1JVFpTT1RDZGRDRWY4QTh5R3JvOVdSMXdwdHI2aVh4WlFfZE1aeHRkYTBSSklrb1hoekdR?oc=5",
+   "source": "HR News",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by HR News.",
    "via": "rules"
   },
   {
@@ -108,6 +119,17 @@
     "Glassdoor"
    ],
    "summary": "Glassdoor reviews &ldquo;often juxtapose holiday bonus cuts against record profits or productivity,&rdquo; the company said, pointing to ongoing workforce tension.",
+   "via": "rules"
+  },
+  {
+   "id": "1db815d82213f2ad",
+   "date": "2026-12-17",
+   "title": "AI hiring governance is turning HR compliance into a design problem",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORU5yR19UV3RPYVJWdEJZNUZHSlI3bDRMYkVMX0lfZkNnWXdhdDZDcm91bFFBVUgwcUtYSW1welBGbXUzNC00Q1QyNXlxRnk2MGpEc2s1UGhON0VmRnEwSEJ1UzlZaDRTNEZTMENtR2lRR25nSUQ5WGtLUnlLcUl2T2txY1d6TWE1Wi1adE53TDRoMi1LcnNr?oc=5",
+   "source": "HR Executive",
+   "category": "AI: Regulation",
+   "vendors": [],
+   "summary": "Reported by HR Executive.",
    "via": "rules"
   },
   {
