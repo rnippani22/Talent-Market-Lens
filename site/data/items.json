@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-22T14:08:29+00:00",
+ "updated": "2026-12-22T23:10:37+00:00",
  "items": [
+  {
+   "id": "5abaf7a7c15d4173",
+   "date": "2026-12-22",
+   "title": "Can AI Skills Save Law Students From Biglaw’s AI Hiring Squeeze?",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaUJlMi1mbGp1R2VPdjRuTlpRMmtSaU5LcUhiRDU2WWM4d19JSTRjS2FSWkdqaUd5UjdsT0NkRVEwQnI4d3hEeWQ1WHowd3ZsYlFzOHpubGktdE52SjdXSDJUQXRSZE44QVAwY0wtVE9RLXBGcGF0UWxCTHZzblg0ZkRYeTk2X2tYQXQtOE1ReVc5bkhGOG1abTBVNA?oc=5",
+   "source": "Above the Law",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Above the Law.",
+   "via": "rules"
+  },
+  {
+   "id": "7c8006ecf67e2ce4",
+   "date": "2026-12-22",
+   "title": "Tech Tuesday: The best AI-assisted hiring tools for small businesses in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaFRENjVhdW1PTjdzaEw3MHI2eFRrYWVLSHA0ZjNCNFQzWkVBcUtBQWsyS1o1dW52MTk1UFpmNE9uQ3dJRE9qOW9INUl6MVlUZ1FMaWlTczNHejhfOWhwV3MwSDg3blNjYUFwMzJzRXpUYkMwRGJPR2toZWg4YUktMjVjVjhQQ3N2VXg2Q0I3SUs3X1BFTU9vaTRLTG5KX2tTWTZqeGxlM0FXTWJNNDZxTmdUNlFubWtxX1hCWTNiWmJkSzNaRjJmU0h3?oc=5",
+   "source": "Dynamic Business",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Dynamic Business.",
+   "via": "rules"
+  },
+  {
+   "id": "f8f9735dbcaa241f",
+   "date": "2026-12-22",
+   "title": "The AI Hiring Evaluation Said This Developer Lacked Experience, There Was One Huge Problem: He Wrote The Program",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT0FBbGlqQnluRVFnbkFuakozUGdSQ3p6Vy1EcXZldzc4dVRfTm5fOE1aN0ZrM1p2WWhtTjljYzE3S0xINDI5dHp6cGFwbDZBX3RzWFJqQ2V6RDI5S1ZGaXgtaklnTWVRcW5JRmx2cHR5eUMwS053ZXpuUXFyQWFGdHJB?oc=5",
+   "source": "Yahoo News Singapore",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Yahoo News Singapore.",
+   "via": "rules"
+  },
   {
    "id": "21992d944e72e334",
    "date": "2026-12-21",
@@ -47,6 +80,17 @@
     "Workable"
    ],
    "summary": "AI: Recruiter experience: Workable. Reported by IndyStar.",
+   "via": "rules"
+  },
+  {
+   "id": "0fa027f1a2ba45e5",
+   "date": "2026-12-21",
+   "title": "TalentReef - Hourly hiring software",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1fX2lOa3M3b0FvZFBPQVByM0ZLd1lZTFZmZVUzUVltdWl0Qmh0and0WC14RXRFRUFFUjlXa1AwcjlpcEhl?oc=5",
+   "source": "yespress.io",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by yespress.io.",
    "via": "rules"
   },
   {
@@ -211,6 +255,17 @@
    "category": "AI: Regulation",
    "vendors": [],
    "summary": "Reported by HR Executive.",
+   "via": "rules"
+  },
+  {
+   "id": "409eaadf1b646494",
+   "date": "2026-12-17",
+   "title": "AI Hiring in India Rises 29% in 2026 as IT Recruitment Stays Flat",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVTB0ZjdyOGlmNUN2QXNKY3g0MzU3NnViRGo1Y3p1amNJTG8yUTNlancyVlJaaVdVWWRuQXFDWmZsWEdVTm9IYUhmdE50Y0w4NFFHMEN0M04tWXlScG5lNXotWjVGTHc3VkplRDl0bTNjUWstSkc3UE9tZHFNUWEtdVlOWUh6TFZFVFdRdXk3MDBqRnpZ?oc=5",
+   "source": "Elets CIO",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Elets CIO.",
    "via": "rules"
   },
   {
