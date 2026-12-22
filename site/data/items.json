@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:29:34+00:00",
+ "updated": "2026-12-22T00:40:03+00:00",
  "items": [
   {
    "id": "21992d944e72e334",
@@ -34,6 +34,19 @@
    "category": "Event",
    "vendors": [],
    "summary": "Reported by quettavoice.com.",
+   "via": "rules"
+  },
+  {
+   "id": "800cb28fcb5e471e",
+   "date": "2026-12-21",
+   "title": "Workable Launches 360 Agent, Expanding Its AI Recruiting Agent Beyond Initial Screening",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQlVqcURpYnNQd21MWEpkcjRxMmZQRVotOElYcWxkNUVpWl9HMzRPLXIzS0NuRnR4MFNKZUUzaXhxLUVmNDN5X19XNk9rekpsZGM5XzJjcmh0Q01PRmJZaTN5NUpXQWNZMEdpTkFlYlhiMHNIX1BFa1JsdER0U0RtVzRaVXNadmwzMUdNWmhGX2ZFOFpPbUYwMldxYm5JZzh2dklxS29SVUFLZzFSOWFYV29wV2NfekpybG1qQVZWWGJtVWNnQUlHLWpGVzhJaTU1c3NIWDJR?oc=5",
+   "source": "IndyStar",
+   "category": "AI: Recruiter experience",
+   "vendors": [
+    "Workable"
+   ],
+   "summary": "AI: Recruiter experience: Workable. Reported by IndyStar.",
    "via": "rules"
   },
   {
@@ -321,6 +334,17 @@
    "category": "Other",
    "vendors": [],
    "summary": "Reported by yespress.io.",
+   "via": "rules"
+  },
+  {
+   "id": "4d6ba04b7ddd0283",
+   "date": "2026-12-16",
+   "title": "AI recruiting startup Kello lands $3.7 million in Peak XV-led seed round, Inc42 reports",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBLSWh0cGhrdUdVbnFRckZEMFNyLUFIcVFSOVdUN0FIMGM1Y1hjcTF4dlNyNnVGRVhib3dhSVlhVkhHMkhL?oc=5",
+   "source": "Digg",
+   "category": "Funding",
+   "vendors": [],
+   "summary": "Funding: $3.7 million seed. Reported by Digg.",
    "via": "rules"
   },
   {
