@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:05:25+00:00",
+ "updated": "2026-12-23T13:53:43+00:00",
  "items": [
   {
    "id": "543774b73f723c46",
@@ -10,6 +10,17 @@
    "category": "Other",
    "vendors": [],
    "summary": "Reported by HRM Asia.",
+   "via": "rules"
+  },
+  {
+   "id": "488ab9ddab9e91fe",
+   "date": "2026-12-23",
+   "title": "Are HR tech vendors training AI on client data? 89% don't say",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVkExSHpCWmxWUEdMWGRMdUxOR1NmcTRFVEJscGgwcFBFdjl2V01NWnNuLWFENTYtWVhtSjVHTGlGZFo2WEsyZUJ4c0pqUEIycVpyaGs5RU9namlYMEpYSUQ1cHV1TV9xY3dwaG9ZNG0yUzFTZDFaU1oteXJfNnd0V0xyOUVmYjc5bmR3?oc=5",
+   "source": "HR Executive",
+   "category": "AI: HR orgs",
+   "vendors": [],
+   "summary": "Reported by HR Executive.",
    "via": "rules"
   },
   {
