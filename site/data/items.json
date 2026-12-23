@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:53:43+00:00",
+ "updated": "2026-12-23T23:00:08+00:00",
  "items": [
   {
    "id": "543774b73f723c46",
@@ -21,6 +21,28 @@
    "category": "AI: HR orgs",
    "vendors": [],
    "summary": "Reported by HR Executive.",
+   "via": "rules"
+  },
+  {
+   "id": "ca1ff90d76d2a36e",
+   "date": "2026-12-23",
+   "title": "EBE expands AI recruiting tools in Driver ATS",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdFlXVElLcVNveERxZjA1dVhEOHFIOGJPOXhPU0RUbTFndTdFYWZFcEhHT2ZSc1VGNmxJUmYxWmxhQkpSNXB0X0tiVktCRDEtMmY2UlRZZk4wZ1NlRkFva0pheVR3Q0Fjb0JCY3F4VWZ3ZnIyYkZ3QTVlbUJoWmFxRUN3cHV4c01MN3NGMjByekF0cGduczBPTmhDanFTUE1sUUl3cWhFVkQ?oc=5",
+   "source": "Bulk Transporter",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Bulk Transporter.",
+   "via": "rules"
+  },
+  {
+   "id": "e072d2bb587ccc9a",
+   "date": "2026-12-23",
+   "title": "5 AI recruiting trends reshaping hiring in 2027, and what HR leaders need to know now",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOM1ZCN1R2ZHk0ZUNNVG85cHJvckFOUm84YUdERlF2WFRMbnhQMlM5WjUxWlNXQV9fdm5sVDd2SlI0WDlqa1dxdFZSR2FFOXJwQm95MGxvUE9vVS1CR1dROFVyb2lZOHRZYjRKcV8wVjhNNWl2dDdHUDltRVUwd1Z4Z3VtS3VhUWkwYXNiTXYtWlQwbXhOSmVxQ1ZQNi1kTHlPTXBKZmdPYkU4TVIyZjQtZ1NtQy1udnc1SDZPb1FPV0FkakxnU09TME44Q3pCTkVuamtPV0wxeWtoZFY1cTNrSjBXY2RBUlBHQ0o2cU9lYzMxQW8yaFU3Y0x4a2tjYlU2YkxZWGZuRFJzMTkzeVBUSk00dU4?oc=5",
+   "source": "Lee News Central",
+   "category": "AI: HR orgs",
+   "vendors": [],
+   "summary": "Reported by Lee News Central.",
    "via": "rules"
   },
   {
