@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:11:02+00:00",
+ "updated": "2026-12-24T13:57:25+00:00",
  "items": [
   {
    "id": "4691790fd6e60be7",
@@ -10,6 +10,39 @@
    "category": "Other",
    "vendors": [],
    "summary": "Reported by WKRN News 2.",
+   "via": "rules"
+  },
+  {
+   "id": "975cda7269812fff",
+   "date": "2026-12-24",
+   "title": "How to break the AI hiring \"doom loop\"",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzRVpxQkszeEh0Y3l1Q0Z0TW1Iei1ia05OVHE4ejZKTkJ2ZTh4WDBjNGhPQlhJZHpZQVNHSm1UQnlWTTI2SEZoQkZqcktRNEhvVEJlclpSSXhYUU9GZWxSMk5zNjRxQlpSR3FuWFhR?oc=5",
+   "source": "Axios",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Axios.",
+   "via": "rules"
+  },
+  {
+   "id": "6f55c656f57b3c6d",
+   "date": "2026-12-24",
+   "title": "AI hiring raises screening costs and risks for employers",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ2xaa1cycGRhdk9ZZndRNkFTNTllcEZ6U1lkaG9aNnVLaDFRSXRrbG9MczZjd1pSMGU3X1FtdEZJMExPM3FxU0JaRWRtR0ZabWJNTTl1enZHOWljcHlDdFk1XzRJaDZEUXU3XzMxUU50RHcyVXV3QXNGWk5zZURSd0labEowRHoycjQweDJxaVZYWVhfU2c?oc=5",
+   "source": "Traders Union",
+   "category": "Funding",
+   "vendors": [],
+   "summary": "Reported by Traders Union.",
+   "via": "rules"
+  },
+  {
+   "id": "2436f8854a7d4bee",
+   "date": "2026-12-24",
+   "title": "Year Ender 2026: From Remote Work To AI Hiring, How Careers In India Changed In Five Years",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVjhyekdVWmpVLU9fcEhxUFc3RURkNDA5UVhEUC05d2o4VXliRWlpTVQtS3ZpXzVBM0liNnJjRF9YV3NENWx0cVVWMDJTRzUtTThNQktxNDUtUlJFUWN4TWlFMXptQmw3QkM4RUlwdTBRMUFnX3hod0hsaUplWnlFLXBBWklvYS02azFzOVFZZEV3UV9zZFdZTEVNOGNDOWNITEZuNFBNak5oN2JhakdwZndpRE80d2M0TjNvZnNGR01NQjFGY1dFRS1fYXZfSWJRcjQxX1RPbEYxd9IB3wFBVV95cUxQemxBVGgxZkYzcFNrNFkzXzdpT0VfMGp6MEVScEt4dVdNeVdLVkhMdWNWQTB2eFoxbHZ5SzFNS0Q3WGt2WlA3WjFLR201aXBmN2hzNURRTGwxZV9GTTl5M3lGX1VITVJCT1JyZjl5RHo1aWtCeWZyNWFIYW5qRXlwUDVwQTkwSUJqYUxiLTV0enFFV1dCQnF0dm1VTUZpVVF2ZzBJbER3aXIxYnJoSnh6cHE4WWkxTWV2RmFyc0tpVjZNSUExSnBBMUlxRExpdHpiaEd3RE1RLXJOdTRKX0E4?oc=5",
+   "source": "News18",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by News18.",
    "via": "rules"
   },
   {
@@ -70,6 +103,19 @@
     "Workday"
    ],
    "summary": "Deel, Josh Bersin Co., Jobs for the Future, Rippling and Workday also agreed to join the data-driven collective.&nbsp;",
+   "via": "rules"
+  },
+  {
+   "id": "be4684f19adb9140",
+   "date": "2026-12-23",
+   "title": "Workday Recruiting integrates AI guide Bridgette for hiring: Will WDAY hold the MA-200?",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaGo3TXJ5aVZNS2J4MGZYX01nMlBmZEdYaE5BWFlQS0hkdkpqTUVncGJWbU0tSlhzRzB3NVBQLWRGUFNHdjU1LVVVdGlvb1ZCUGtHOTlKY0lWUmV4QzljbzU2a0dOVThCdGxvTTJpYzlhRTBwVXliazVyTGJ0TGVfb0tMTjBVZllEVEN1ZlE1Ujg?oc=5",
+   "source": "Traders Union",
+   "category": "Other",
+   "vendors": [
+    "Workday"
+   ],
+   "summary": "Other: Workday. Reported by Traders Union.",
    "via": "rules"
   },
   {
@@ -162,6 +208,17 @@
    "category": "Other",
    "vendors": [],
    "summary": "Reported by yespress.io.",
+   "via": "rules"
+  },
+  {
+   "id": "2861e13f221c1c0e",
+   "date": "2026-12-21",
+   "title": "Black Man Rejected by More Than 100 Employers as AI Hiring Tools Spark Disputes Worldwide",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5faXRZXzl6d1hOS0NvVGk3M0g3OThvUVVVaFRSSGwwb3hXSW5DZEQ0VUpBa0lGRnBQbDFldm13UDRMc0R2ZExKTThlUE1XSkRISFItUHBYMUx3aEZR?oc=5",
+   "source": "국민일보",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by 국민일보.",
    "via": "rules"
   },
   {
