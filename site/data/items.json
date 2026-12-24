@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T23:00:08+00:00",
+ "updated": "2026-12-24T06:11:02+00:00",
  "items": [
+  {
+   "id": "4691790fd6e60be7",
+   "date": "2026-12-24",
+   "title": "State puts out AI hiring scam warning",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WMEhlblVNRXFNZXVJUUZHSWt3aTBaQW95c0NsXzFNOXkzLUNQOFF1RnZTT2w5MnZ4NE5GQUhLWkVKWUlJaWk4c3F2ZUI0bnd2V2RhY1FTTnZBNFFxWmNTSGdkb0t5SG9Bbl9HYU5TZDd2WWM3TXV6U2kzQmc1bkE?oc=5",
+   "source": "WKRN News 2",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by WKRN News 2.",
+   "via": "rules"
+  },
   {
    "id": "543774b73f723c46",
    "date": "2026-12-23",
@@ -43,6 +54,22 @@
    "category": "AI: HR orgs",
    "vendors": [],
    "summary": "Reported by Lee News Central.",
+   "via": "rules"
+  },
+  {
+   "id": "947336cf2bc02a9b",
+   "date": "2026-12-23",
+   "title": "SHRM, LinkedIn, Indeed to join White House AI workforce initiative",
+   "url": "https://www.hrdive.com/news/shrm-linkedin-indeed-to-join-white-house-ai-workforce-initiative/886704/",
+   "source": "HR Dive",
+   "category": "AI: HR orgs",
+   "vendors": [
+    "LinkedIn",
+    "Indeed",
+    "Rippling",
+    "Workday"
+   ],
+   "summary": "Deel, Josh Bersin Co., Jobs for the Future, Rippling and Workday also agreed to join the data-driven collective.&nbsp;",
    "via": "rules"
   },
   {
