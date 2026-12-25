@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-25T06:06:54+00:00",
+ "updated": "2026-12-25T13:53:23+00:00",
  "items": [
+  {
+   "id": "23346d22a5c0fcdc",
+   "date": "2026-12-25",
+   "title": "HRCap Wins U.S. Patent for AI Hiring Engine",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrcnNRRHpwMXNLajdUd3hndHJ6b0ZYMF9hSEMtUFd3amJwcmkxQnVlenFXVHpJMkVmMFBjQVBDaHZ0NVhVcGtjNmVuYndGVzRPUkE?oc=5",
+   "source": "매일경제",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by 매일경제.",
+   "via": "rules"
+  },
+  {
+   "id": "c0456773f3809a5f",
+   "date": "2026-12-25",
+   "title": "Four Tools, One Workforce: Inside Cherkizovo Group’s HR Tech",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSXl2dEhtUUFIS3F2UHA5N3lBV1pHcnhlYmYzTWZfREpBblUtdUtfV2xwTnpmQjI5b3QtZVdtSG05OW5Gd3JybFppb3d6YlFzQjJKWDQyV2U1dlM5dGZNM19RREFGaE1JVkgzWjBpckYtM3dGQnRmTE9DSDEtQ21vVXI3Rlpoc2I3c0NYOEFUNjFuZXJHazVid3BMWUhMd1o3LUlCX0doX2cwZw?oc=5",
+   "source": "Foreign Policy Journal",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Foreign Policy Journal.",
+   "via": "rules"
+  },
   {
    "id": "4691790fd6e60be7",
    "date": "2026-12-24",
