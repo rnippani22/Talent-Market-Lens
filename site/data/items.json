@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:53:23+00:00",
+ "updated": "2026-12-25T22:59:01+00:00",
  "items": [
   {
    "id": "23346d22a5c0fcdc",
@@ -21,6 +21,28 @@
    "category": "Other",
    "vendors": [],
    "summary": "Reported by Foreign Policy Journal.",
+   "via": "rules"
+  },
+  {
+   "id": "7e9078ec8d39796b",
+   "date": "2026-12-25",
+   "title": "6 Top AI Interview Platforms for Recruiters",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaF9rb3VEdFo3ODFkNDZpU2czOVVvZ2RlY3R3XzFIc19mM28xT2sxZkoyY09BZmJYMmpSaTF4X2NXbnRtVVZuZXVCNnZwMFZTR1ZiTXV5MW4zTFFqSncyQ016T0d2TEJhVVZ3V25nNHVCR2ZNUjFyWmJ5UXBfRnRUWXJYbXFiRkJ1MnRv?oc=5",
+   "source": "techbuzzireland.com",
+   "category": "AI: Recruiter experience",
+   "vendors": [],
+   "summary": "Reported by techbuzzireland.com.",
+   "via": "rules"
+  },
+  {
+   "id": "c561cee080c7afbb",
+   "date": "2026-12-25",
+   "title": "Justice Department Drops Challenge to Colorado’s AI Hiring and Decision Law",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSE11b0lTR3VqRjhIR0M5MlBPWEtzMkdXQ1lVUDBnT3k1VWRNcmZQS0JWQmZCcWVTdVRsM2diZDB1OVVpWEpsMkwyUGszNWV1MkpVWk1OeERxY1R0UDFNMU00SHozTldmVTdIRlJkVHgxbkt1SHZtbVZlbk8yN1hRMl9WWFUwZHJuMzF2REtmYUpVMm83NG5BWnZpQmtxYzI3WVE?oc=5",
+   "source": "immigration-analytics.com",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by immigration-analytics.com.",
    "via": "rules"
   },
   {
