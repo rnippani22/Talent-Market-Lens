@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-27T13:24:03+00:00",
+ "updated": "2026-12-27T22:20:00+00:00",
  "items": [
+  {
+   "id": "1d9e3804cc6d1c3f",
+   "date": "2026-12-27",
+   "title": "How ATS Resume Parsing Works: Build a PDF Extraction Check in Python",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaXA2MTFld3FwTzUxbEFNVFFzeWRqT19uMUVfV3pOLUxldWlwLTJWa3BKaDA5NWpWTHFCVzBQc25NLTlDTE9pUk56SUc2aWd6NG9TRFYxNkx5RkdmbHhBbDhZellqZ2haN0xmVjlvVEJNNTBwRnhZRFViRlNiVWl5cS13N0N5N1J6bkY0MXUwT3R6VEZQcjBtc053?oc=5",
+   "source": "SitePoint",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by SitePoint.",
+   "via": "rules"
+  },
+  {
+   "id": "8a3003f4ea19ce00",
+   "date": "2026-12-27",
+   "title": "7 Best Applicant Tracking Software for Small Businesses in 2027",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeDU3UkpXQXJVT00zSVk0aUFsUmVEQlRKY01mWDEwajhJWGRXSjBqX2FLcVZyQS1QaHBtUHc3WlFlWE5UZXpKbkR4Vi1qWnF5dTZybkFSUFJmSHVpb0VQZnZFVUlJa2ZJaW5PTEdKR044b0l6aEFtYTN6eU1zbzl0ZGtsdGxkMjA?oc=5",
+   "source": "SSBCrack",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by SSBCrack.",
+   "via": "rules"
+  },
   {
    "id": "00d57933385ecae9",
    "date": "2026-12-26",
