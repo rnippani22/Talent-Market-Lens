@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-28T06:42:59+00:00",
+ "updated": "2026-12-28T22:31:32+00:00",
  "items": [
+  {
+   "id": "1c1b842c6de1a0d0",
+   "date": "2026-12-28",
+   "title": "15 HR Tech Companies in Berlin to Know",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TVUxCLTFLRWhRanRHNGs5d3g4Vks1WXRNU2VFRTNER1NCNlY4SnZReC1JdmVYMWU1Ny1pbHdveUxmR1ZjaFBpbXNmalVTZlVCN2pLMUw2TGtrZ3htaXpKdWlkMm5iaEJpMmxVVEJ3?oc=5",
+   "source": "Built In",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Built In.",
+   "via": "rules"
+  },
   {
    "id": "1d9e3804cc6d1c3f",
    "date": "2026-12-27",
@@ -120,6 +131,17 @@
    "category": "Other",
    "vendors": [],
    "summary": "Reported by News18.",
+   "via": "rules"
+  },
+  {
+   "id": "1bcf56d6b93260ad",
+   "date": "2026-12-24",
+   "title": "HR tech firm Zimyo launches AI-native platform to automate workflows - People Matters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMGdmRzhNc3FXWHZqdFNyenNpSnBGQWVBR0JGOHVKWmZrNFVsQzNKWHBfRUhwdDRmS0YwSkxrYXJFYnhLTkFhVkppc05xSXN0czk2OWVfYnFITHRwVlY5b3ZmbFV0d1I5S0I4NExJNW5ZSnBmS1l3Zm9TYzVuRUJ0YzQzWkFqMDc5NXd5MDNiOGZMWkhmc3loY2J1QW9lLTJzNUdqR3dIQzl3WGdDaUItZHZwMEtUSTUtWEd5a3g1aw?oc=5",
+   "source": "HR News",
+   "category": "AI: HR orgs",
+   "vendors": [],
+   "summary": "Reported by HR News.",
    "via": "rules"
   },
   {
