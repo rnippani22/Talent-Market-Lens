@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-29T07:13:31+00:00",
+ "updated": "2026-12-29T20:00:07+00:00",
  "items": [
+  {
+   "id": "ddba04998829b548",
+   "date": "2026-12-29",
+   "title": "What to Ask AI Hiring Vendors on Bias, Data, and Audit Rights",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZjQ5VG40cjFsS2xoLWlaMktmUzhCUkVGMlRGa2xwRVNSeE8xTnJscVhGVHdISlFDT3g2dUU2ZC1jb1JvVzNuMGsxZEFMdEZuSFlyU05RZ2hkZ0FHSjcxdlZ6dklsangtWVlxNGtQR3lnczRuSnc4UWpYemF6bTlGN05sajdhRXZETEctMkVySHF1SjlPTks0Uw?oc=5",
+   "source": "Mexico Business News",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Mexico Business News.",
+   "via": "rules"
+  },
+  {
+   "id": "b8b8d87ec2c44482",
+   "date": "2026-12-29",
+   "title": "Software Developers Dominate AI Hiring: 62% of AI-Related ICT Job Postings Target These Roles",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOem54RUNsZHhrdnhUcmJDUHRHMF95bllINURvZ1VCVUdjekhtLTNhRm1vSGtvenVWMVBlTlhHVjBYWFFXRFZDVHdaNEhudUhXdTByWUFoQzV6YVJQRDVUV3R0YWk1X3dTMFJHZXdlMENBZkg0QjUwX3p0MzhkX2hyRXJVTTBkaG9yY3Iw?oc=5",
+   "source": "PW",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by PW.",
+   "via": "rules"
+  },
+  {
+   "id": "58558d227504e3fb",
+   "date": "2026-12-29",
+   "title": "Info Edge reports cyber incident at HR tech platform Zwayam",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ1B6MllhQXJxbGFVYzY3TEY0c1pvb2lJZEpqUmpJUmRCU0VPMGtqQTNrcUxmejUxSmNlWGlhaS1MdkZtUmFtNHEtRF82cXJTVU5FSjQ3aTZzYVVQdVlyNVBvZWJTQkotbUhGNWJWOGN1NVFqUDdwQ0hBMFZGVmJJZ0hUQUUwMWM5MUVaU2ZEOG43S2pNYVVVcVhSNHAwS0g3a0NsNmczSUFxSGZ2eUZ2TEhaR0l0UmZpV0dQS29n0gHDAUFVX3lxTE1KYVM3SWNJVjRZS1RYdUM1WjVRNlFsalRER2JqQjRDM0hicmFQM3VSTDgzdFI0Mko1cFE0WnN6OHByNW1lTm91MUN5MTA3ekNMV1ZSQWJWWmQ1azVyelFzTHZUNjViU1lST3p4X1V5VXVWUzBjNXpNQlpYMHhxR0xwQmFpeUxnem9mcXZWczVlVndnM3lVQzhONGllblNDQjZSYlgwbzdOeDlyMVhaUnRlbWttQ3FQZWlEOHFibl9GWXowQQ?oc=5",
+   "source": "ETHRWorld",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by ETHRWorld.",
+   "via": "rules"
+  },
   {
    "id": "1c1b842c6de1a0d0",
    "date": "2026-12-28",
@@ -21,6 +54,17 @@
    "category": "AI: HR orgs",
    "vendors": [],
    "summary": "Reported by PC Tech Magazine.",
+   "via": "rules"
+  },
+  {
+   "id": "87ddc3571eef2d4c",
+   "date": "2026-12-28",
+   "title": "Week in AI Careers: DOJ Drops Its Colorado AI Hiring Law Challenge, Singapore’s AI-Adopting Firms Report Reduced Hiring, and Malaysian AI Job Ads Move Beyond Tech",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxON25ZbENEQndmUzNISWtkc1pUV2RMTHRveFJEQWxPQkhGWmpUSno2bWEwX2RRRmFUUHVtZDl3a1lvdlBPcnhQWXZMN0ZYWnR6cjlhbmRrVlp3U3c2TllEUmpFTF9QZTBqU1NzMnAxbUJKckNab2htbU1KdzMxSTdiTEl2VXVlRHFrMGR0MVdNY0o5VmZLbWc0ZG94bk1MQ0tfakcwM1M5T2hZYjAtR1hTSEQ1cjJfbnlHd1BxSHBvX2dxSENoMkN1eFZCemRZa1lBdW1CV1hMSWx0eW14S191SlpsXzhVek5zNlByaEdkZUFjdTJMSmVNc1ZPY01yQjhWR29qZTNoOHFPT2MtYlo3cmc1ZmQwa0RpMUppUndBWTlseHpkR2FHdlVxUXM?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by NewsBreak: Local News & Alerts.",
    "via": "rules"
   },
   {
