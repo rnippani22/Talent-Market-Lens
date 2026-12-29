@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:31:32+00:00",
+ "updated": "2026-12-29T07:13:31+00:00",
  "items": [
   {
    "id": "1c1b842c6de1a0d0",
@@ -10,6 +10,17 @@
    "category": "Other",
    "vendors": [],
    "summary": "Reported by Built In.",
+   "via": "rules"
+  },
+  {
+   "id": "638bb7a95f6b7a9e",
+   "date": "2026-12-28",
+   "title": "How AI Is Changing HR Technology in Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYWJFdmR0eWd6WW11MUlzRnhWcnJNMDI0MnNCN2VkWTNYWFlZT1E5c2xoQmlRMFRHQ3JPLUJVR1F5Y1hJNVZfOE0yMlNFN3pXYXZDVFI2Q0lVQ2xzMHBnN1NUeUlHaDNnWjE3ZERSaWlQT3pnT0dXS2htWnpON3JMbA?oc=5",
+   "source": "PC Tech Magazine",
+   "category": "AI: HR orgs",
+   "vendors": [],
+   "summary": "Reported by PC Tech Magazine.",
    "via": "rules"
   },
   {
