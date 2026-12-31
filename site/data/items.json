@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-31T06:28:11+00:00",
+ "updated": "2026-12-31T19:53:30+00:00",
  "items": [
+  {
+   "id": "177662bcdabd4339",
+   "date": "2026-12-31",
+   "title": "Cyber nightmare freezes a major hiring platform, leaving job seekers in the dark",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNejVrd3VOQndCeGU3QmNGMEQtWWtZbmJEaXhaTkdQTGVES1hjUFFMbE1DSjEtVDFxclRLVXB5Rm4zVEx4Q0FDWlo2ekpuQWtHQTItcnJMZndfaWwwWGhGMTFMWGlERmpLd2c2U0JvMUg1bmJNQVhObEw3Zk9NRUp0MG1saTJUc2pIWGtYTEplYmx5ZElQUmRTMFFHeC1JZw?oc=5",
+   "source": "Business Insider",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Business Insider.",
+   "via": "rules"
+  },
+  {
+   "id": "026828284fee9e49",
+   "date": "2026-12-31",
+   "title": "ICIMS has been down for weeks. What should HR do now?",
+   "url": "https://www.hrdive.com/news/icims-has-been-down-for-weeks-what-should-hr-do-now/886817/",
+   "source": "HR Dive",
+   "category": "M&A",
+   "vendors": [],
+   "summary": "The suite of talent acquisition tools was taken offline Dec. 17 in response to a security incident.",
+   "via": "rules"
+  },
   {
    "id": "c5e8d448cd3e8ec9",
    "date": "2026-12-30",
@@ -76,6 +98,17 @@
    "category": "Other",
    "vendors": [],
    "summary": "Reported by NewsBreak: Local News & Alerts.",
+   "via": "rules"
+  },
+  {
+   "id": "7b5d1390f51a9702",
+   "date": "2026-12-28",
+   "title": "AI Recruitment Market Size, Growth Analysis, 2035",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5POTlzdDdLcTlNVF9HQ1J6MGN3dDJPbFRMUXVkSHFHYXhIOUtDcVB6QzNfcGVSS1hjNUNkTEpIVHIyWmhiQ0NTR2I3R1RnNFBLZ1NJQTVpVXBkdmJHYWdUalIwUWFSaGZha19FWk5IWFlyRzliRFZJZ2xfWQ?oc=5",
+   "source": "Market Research Future",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Market Research Future.",
    "via": "rules"
   },
   {
