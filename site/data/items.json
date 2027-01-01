@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:53:30+00:00",
+ "updated": "2027-01-01T06:59:16+00:00",
  "items": [
   {
    "id": "177662bcdabd4339",
@@ -24,6 +24,41 @@
    "via": "rules"
   },
   {
+   "id": "cdfd5ceb32eee50c",
+   "date": "2026-12-31",
+   "title": "iCIMS hiring platform stays offline after intrusion, access returns Jan. 4",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRElmY1dHdi1mRXo4RjAyZ1oyeE9OOG1ULWV4MUwyY293TUR2dGxOUnA4bWk3a1JibTZ4SnhYTmZvWVl1R1VFUThhLThhSXFQRGNkOFVXYmdIT3MyVDMtdWdqWnJkdjBrODd5X1dKZnBBYnVmX1lYMUVjRU5BVzkwQjVxMldJbWlGU2plRFVMRklaZzZuUXdOaDJqRlZCTmo0Y0tsdG9Dc0pwLWcyLUl5ZlQya3NCcXM?oc=5",
+   "source": "MLQ.ai",
+   "category": "Other",
+   "vendors": [
+    "iCIMS"
+   ],
+   "summary": "Other: iCIMS. Reported by MLQ.ai.",
+   "via": "rules"
+  },
+  {
+   "id": "cb180398a07b6aa7",
+   "date": "2026-12-31",
+   "title": "Thousand of companies impacted by applicant tracking system outage",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRUJiSXZNcnRKZTZDb1ZMcC1WcV81WndMdFFKa2JnUFIxZEdTa0RWRng0enhwRDV1RVVSdjBDd2kwbFZuMGxzVTg4SkRoOHdUcFpQdWJHZmlkYlJnanNMVVU5Q3I2V0JIZUN5d0ZjZDBmQkY1dHN3eFBQLVhFRzFVUmwwZnN5QS1YSUU4RUFZUmM3M19Oa2poaHFjUFRHN3hQTklMUjM5cWk0dWZaMTZNdFdlNkkwaFFWOU16aWpfTU5Ma0E?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by NewsBreak: Local News & Alerts.",
+   "via": "rules"
+  },
+  {
+   "id": "b40a74e8a731a921",
+   "date": "2026-12-31",
+   "title": "Frontier AI Hiring Meets Supply Chain Security: Hardening Python RLHF Pipelines for Turing Data Scientists + Video",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qUzBpYi12eWh6M3MzZnAzYXozVURJakJfU0tnYUVNc3NsMmRaS1piLWt6RUI3NXY5VF84?oc=5",
+   "source": "Howl.Link",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Howl.Link.",
+   "via": "rules"
+  },
+  {
    "id": "c5e8d448cd3e8ec9",
    "date": "2026-12-30",
    "title": "Top 5 AI Hiring Software Tools to Reduce Recruitment Time",
@@ -32,6 +67,20 @@
    "category": "Other",
    "vendors": [],
    "summary": "Reported by The Tribune.",
+   "via": "rules"
+  },
+  {
+   "id": "7322423002634072",
+   "date": "2026-12-30",
+   "title": "Phenom Recognized Among the Four Highest Scoring Vendors Across Every Use Case in the Gartner Critical Capabilities for Talent Acquisition (Recruiting) Suites",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOb1pzZlNacGxuQ1lkZzA1bWRxZWRQdEUteW5RMm1JN2Fua054UllpRXlxc2pYTm5XZXA3c0JPOS1tQzVjZS10N3JzYmszdi11NDBqU09JbXliMXpNaGtZMTVUUm10TXdubWdhS25XTUFEenZMSlVGVHc2T2xQZHIwZEtKZmUzbVN3bGhXVEVZWDNHSGdFMEwxWEk3bWtJNC1ZTV9DWF9LU0N1UFFkR09PLVNrTld4RXNQYnI5NFo0amdNZnJhLTB5cUNkX3VWTFV5WnRSaVJyM3FzaHVjT2hOcXBBRGxyWm9DbmQzNGxIT0Fua2xqRlo3Q1BSQ2NubzRLVGNlZ0tqbXVuRGVlYnpIMTZYZkFiRXJSdE1VVVlCUnY?oc=5",
+   "source": "WBOC TV",
+   "category": "Analyst",
+   "vendors": [
+    "Phenom",
+    "Gartner"
+   ],
+   "summary": "Analyst: Phenom, Gartner. Reported by WBOC TV.",
    "via": "rules"
   },
   {
@@ -112,6 +161,17 @@
    "via": "rules"
   },
   {
+   "id": "8432bf4d0f08ecd2",
+   "date": "2026-12-28",
+   "title": "US defense-tech giant Shield AI hiring in Israel - Globes",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd0pxWjY2MG5UcVNUSVJjdjJVTWRzamNrazlUY2xxNWxpUlI3M0xHbWxxUEp1cGdVcUxXSEU0dG9rNGRBdXotakJkdGM3dC1aOEJIdTJpQUtBMExsUWVNQXNxNldIOWpPN3IzdDA5V05EeXdGdFNZaXdPNDk2X1ZLTFh2QlQ5MGxmczdhb0xxX1lPSG1MWVJQSEpR?oc=5",
+   "source": "Israel Business News",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Israel Business News.",
+   "via": "rules"
+  },
+  {
    "id": "1d9e3804cc6d1c3f",
    "date": "2026-12-27",
    "title": "How ATS Resume Parsing Works: Build a PDF Extraction Check in Python",
@@ -142,6 +202,17 @@
    "category": "Other",
    "vendors": [],
    "summary": "Reported by BW People.",
+   "via": "rules"
+  },
+  {
+   "id": "c01c3009d3c77a2d",
+   "date": "2026-12-26",
+   "title": "Why Do AI Hiring Audits Disagree? | NeurIPS 2026 Reflections, Part 1",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUFVBd0lWSkZXcWR2TkZZYzNTZ0h1eXZoUFNoOTNkNnZMZTRTYUk4enRHdVdoRXBlcWRhSnV3dXhvc1JITklqS0FqWEI2N0RHZ2l5NlBqN190RzlQQ2dUNkswaGp3bHhSSzhIUWZwNGI4NWJDd0lRbW41NlRrY3c5YVpQV2phYlVGRFFtODJrZ1ZwbXgzYmE4OWxhSHRDTjRQUjZJNzcxWnFOLXRWVmc?oc=5",
+   "source": "Medium",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by Medium.",
    "via": "rules"
   },
   {
