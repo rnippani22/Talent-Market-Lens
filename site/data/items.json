@@ -1,6 +1,28 @@
 {
- "updated": "2027-01-01T06:59:16+00:00",
+ "updated": "2027-01-01T19:54:40+00:00",
  "items": [
+  {
+   "id": "3e29ba327e0f2c18",
+   "date": "2027-01-01",
+   "title": "How ATS Automation Reduces Recruitment Turnaround Time",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWZrVHJyVDU0bTdacW9fTll0TVdnNVZtQnpudzJIWUNzTUY0U2I0UEZRNWNVaWtpN3plNWw1Yl8yZXRwMTF4dDYwUEl1dzlOcVFVdTRST1dUa29vVUJ3QmtzQ1ZRTklLaGhUX3NOR3lrZExNMnh0R1FWRlJCS1hRUktfVGhQVDRwcGgwZi1PTFQza0V5WjNQSTFpeUh2LWZBaWZrZ0F6a0NGZXlDN09zVWZHbTI?oc=5",
+   "source": "SHRM",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by SHRM.",
+   "via": "rules"
+  },
+  {
+   "id": "9355a21e949b15fc",
+   "date": "2027-01-01",
+   "title": "Harver - Predictive Hiring Software",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1TY2h4Sk1MZ244eVN4aHZxVlluTFBpOTRiS3BmT2FGbGxUR19STW9HYzdYLTMxR01oNS05Ylk1UQ?oc=5",
+   "source": "yespress.io",
+   "category": "Other",
+   "vendors": [],
+   "summary": "Reported by yespress.io.",
+   "via": "rules"
+  },
   {
    "id": "177662bcdabd4339",
    "date": "2026-12-31",
