@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:54:40+00:00",
+ "updated": "2027-01-02T06:26:43+00:00",
  "items": [
   {
    "id": "3e29ba327e0f2c18",
@@ -407,6 +407,17 @@
     "Workday"
    ],
    "summary": "Other: Workday. Reported by Traders Union.",
+   "via": "rules"
+  },
+  {
+   "id": "0a58ac72399fba06",
+   "date": "2026-12-23",
+   "title": "HR tech platform HONO raises $5 million in series A funding",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbXhrMTJVUHVWcnJqQjF3M3FSYW5JZ3ZOSkRXUXR2X1JpN2ZMWFNDZjNOVmRNM0RoLWY1d3dpcW8yMVFxUktiWnBoM25jY2pPdzlWLVZNdHY1eHZrUTNIQ2hNSkxpYWp5LS1McUoybzdtVU9jRkVMd3hTaldRMTlOclFfYzlWVEhvdF80eXJlWFd6YjBGZHBUWTg1SEw5OFg3amZDUWE3OTdnem9kNGlIZVVxbUROQVhCa1BKdF9PSlpsZw?oc=5",
+   "source": "People Matters Global",
+   "category": "Funding",
+   "vendors": [],
+   "summary": "Funding: $5 million series A. Reported by People Matters Global.",
    "via": "rules"
   },
   {
